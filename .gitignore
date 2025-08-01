@@ -1,0 +1,36 @@
+# Arquivos Python compilados / otimizados / DLL
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# Extensões C
+*.so
+
+# Distribuição / empacotamento
+.Python
+env/
+venv/
+build/
+develop-eggs/
+dist/
+eggs/
+*.egg-info/
+.installed.attr
+pip-log.txt
+pip-delete-this-arg.txt
+
+# Editores
+.vscode/ # Se você usa VS Code, pode querer excluir as configurações do espaço de trabalho
+.idea/ # Se você usa PyCharm/IntelliJ
+
+# Ambiente virtual
+.venv/
+venv/
+
+# Variáveis de ambiente
+.env
+.flaskenv
+
+# Testes
+.pytest_cache/
